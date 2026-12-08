@@ -1,0 +1,11 @@
+import React from 'react'
+
+function More() {
+    return (
+      <p className="py-20 text-sm italic text-fun-gray">
+        That's not all... check out my work on <a className="text-fun-pink underline" href="https://github.com/seth-16-one" target="_blank">my GitHub</a>!
+      </p>
+    );
+}
+
+export default More
